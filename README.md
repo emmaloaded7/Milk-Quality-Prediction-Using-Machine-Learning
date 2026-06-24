@@ -95,7 +95,7 @@ Both models are evaluated and compared:
 | Random Forest    | Higher | 0.99
 | SVM              | Lower| 0.75
 
-> The final result depends on dataset split and hyperparameters.
+> The final result depends on perfermance of the model
 
 ---
 
